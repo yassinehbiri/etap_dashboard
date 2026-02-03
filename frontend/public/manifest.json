@@ -1,0 +1,17 @@
+{
+    "short_name": "ETAP Dashboard",
+    "name": "ETAP Petroleum Operations Monitoring Dashboard",
+    "description": "Real-time monitoring system for petroleum operations at ETAP",
+    "icons": [
+        {
+            "src": "favicon.ico",
+            "sizes": "64x64 32x32 24x24 16x16",
+            "type": "image/x-icon"
+        }
+    ],
+    "start_url": ".",
+    "display": "standalone",
+    "theme_color": "#1976d2",
+    "background_color": "#0a1929",
+    "orientation": "portrait-primary"
+}

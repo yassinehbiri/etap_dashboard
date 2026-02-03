@@ -1,0 +1,23 @@
+{
+  "name": "etap-petroleum-dashboard",
+  "version": "1.0.0",
+  "description": "MERN Stack Petroleum Operations Monitoring Dashboard for ETAP",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "seed": "cd backend && node scripts/seedData.js",
+    "add-data": "cd backend && node scripts/addMoreData.js",
+    "test-server": "cd backend && node test-server.js",
+    "verify-users": "cd backend && node scripts/verifyUsers.js"
+  },
+  "keywords": ["mern", "petroleum", "dashboard", "etap"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
